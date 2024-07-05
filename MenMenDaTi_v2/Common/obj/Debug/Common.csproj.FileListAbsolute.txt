@@ -1,0 +1,44 @@
+F:\Code\MenMenDaTi\Common\bin\Debug\Common.dll
+F:\Code\MenMenDaTi\Common\bin\Debug\Common.pdb
+F:\Code\MenMenDaTi\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+F:\Code\MenMenDaTi\Common\obj\Debug\Common.dll
+F:\Code\MenMenDaTi\Common\obj\Debug\Common.pdb
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\bin\Debug\Common.dll
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\bin\Debug\Common.pdb
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\obj\Debug\Common.csprojAssemblyReference.cache
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\obj\Debug\Common.dll
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\obj\Debug\Common.pdb
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\bin\Debug\Common.dll
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\bin\Debug\Common.pdb
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\obj\Debug\Common.dll
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\obj\Debug\Common.pdb
+F:\Code\MenMenDaTi\Common\bin\Debug\AngleSharp.dll
+F:\Code\MenMenDaTi\Common\bin\Debug\System.Text.Encoding.CodePages.dll
+F:\Code\MenMenDaTi\Common\bin\Debug\AngleSharp.xml
+F:\Code\MenMenDaTi\Common\obj\Debug\Common.csproj.CopyComplete
+F:\Code\MenMenDaTi\Common\obj\Debug\Common.csprojAssemblyReference.cache
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\Common.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\Common.pdb
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\AngleSharp.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\System.Text.Encoding.CodePages.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\AngleSharp.xml
+F:\workspace\csharp\MenMenDaTi_2\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+F:\workspace\csharp\MenMenDaTi_2\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+F:\workspace\csharp\MenMenDaTi_2\Common\obj\Debug\Common.csproj.Up2Date
+F:\workspace\csharp\MenMenDaTi_2\Common\obj\Debug\Common.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\obj\Debug\Common.pdb
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScriptV8.win-x86.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScriptV8.win-x64.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.Core.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.V8.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.V8.ICUData.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.Windows.Core.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.Windows.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\Newtonsoft.Json.dll
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.Core.xml
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.V8.xml
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.V8.ICUData.xml
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.Windows.xml
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\ClearScript.Windows.Core.xml
+F:\workspace\csharp\MenMenDaTi_2\Common\bin\Debug\Newtonsoft.Json.xml

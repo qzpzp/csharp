@@ -1,0 +1,70 @@
+﻿【登录返回】{"success":true,"bkpa":"","msg":"认证通过，系统将跳转到我的中心。"}
+【答题URL】http://5y.lingnan.edu.cn/PublicHtml/CoureStudyLm/201614/Plan/000000_201614_gdoa_Test.html
+匹配到【93】个操作题
+匹配到【7】个未完成的操作题
+acct目录已存在。
+cap目录已存在。
+当前第32题
+当前时间: 2024-05-19 00:20:45
+等待0分
+等待后的时间: 2024-05-19 00:20:58
+答题成功<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><TransFileResponse xmlns="http://tempuri.org/"><TransFileResult>{"retval":1,"errmsg":"Error","token":"","data":"{\"us\":{\"username\":\"罗秋梅\",\"lmid\":3,\"lmguid\":\"CS0000002016141136081158132600832\",\"submitshu\":4,\"testscore\":100.0,\"examfs\":15.0,\"studfs\":15.0,\"videorate\":0.0,\"testdate\":\"2024-05-19 00:20:59\",\"usvlst\":[]},\"success\":true,\"bkpa\":null,\"msg\":\"测试成绩已保存。\"}","data1":"","data2":"","modelname":"string","datatype":0}</TransFileResult></TransFileResponse></soap:Body></soap:Envelope>
+当前第35题
+当前时间: 2024-05-19 00:22:47
+等待0分
+等待后的时间: 2024-05-19 00:23:08
+答题成功<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><TransFileResponse xmlns="http://tempuri.org/"><TransFileResult>{"retval":1,"errmsg":"Error","token":"","data":"{\"us\":{\"username\":\"罗秋梅\",\"lmid\":3,\"lmguid\":\"CS0000002016141136081471031873536\",\"submitshu\":3,\"testscore\":100.0,\"examfs\":15.0,\"studfs\":15.0,\"videorate\":0.0,\"testdate\":\"2024-05-19 00:23:08\",\"usvlst\":[]},\"success\":true,\"bkpa\":null,\"msg\":\"测试成绩已保存。\"}","data1":"","data2":"","modelname":"string","datatype":0}</TransFileResult></TransFileResponse></soap:Body></soap:Envelope>
+当前第36题
+当前时间: 2024-05-19 00:25:01
+等待0分
+等待后的时间: 2024-05-19 00:25:23
+答题成功<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><TransFileResponse xmlns="http://tempuri.org/"><TransFileResult>{"retval":1,"errmsg":"Error","token":"","data":"{\"us\":{\"username\":\"罗秋梅\",\"lmid\":3,\"lmguid\":\"CS0000002016141136081471098982400\",\"submitshu\":3,\"testscore\":100.0,\"examfs\":15.0,\"studfs\":15.0,\"videorate\":0.0,\"testdate\":\"2024-05-19 00:25:23\",\"usvlst\":[]},\"success\":true,\"bkpa\":null,\"msg\":\"测试成绩已保存。\"}","data1":"","data2":"","modelname":"string","datatype":0}</TransFileResult></TransFileResponse></soap:Body></soap:Envelope>
+当前第37题
+当前时间: 2024-05-19 00:27:48
+等待0分
+等待后的时间: 2024-05-19 00:28:13
+答题成功<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><TransFileResponse xmlns="http://tempuri.org/"><TransFileResult>{"retval":1,"errmsg":"Error","token":"","data":"{\"us\":{\"username\":\"罗秋梅\",\"lmid\":3,\"lmguid\":\"CS0000002016141136081471161896960\",\"submitshu\":3,\"testscore\":100.0,\"examfs\":15.0,\"studfs\":15.0,\"videorate\":0.0,\"testdate\":\"2024-05-19 00:28:14\",\"usvlst\":[]},\"success\":true,\"bkpa\":null,\"msg\":\"测试成绩已保存。\"}","data1":"","data2":"","modelname":"string","datatype":0}</TransFileResult></TransFileResponse></soap:Body></soap:Envelope>
+当前第40题
+当前时间: 2024-05-19 00:30:28
+等待0分
+等待后的时间: 2024-05-19 00:30:39
+答题成功<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><TransFileResponse xmlns="http://tempuri.org/"><TransFileResult>{"retval":1,"errmsg":"Error","token":"","data":"{\"us\":{\"username\":\"罗秋梅\",\"lmid\":3,\"lmguid\":\"CS0000002016141136081657271554048\",\"submitshu\":3,\"testscore\":100.0,\"examfs\":15.0,\"studfs\":15.0,\"videorate\":0.0,\"testdate\":\"2024-05-19 00:30:40\",\"usvlst\":[]},\"success\":true,\"bkpa\":null,\"msg\":\"测试成绩已保存。\"}","data1":"","data2":"","modelname":"string","datatype":0}</TransFileResult></TransFileResponse></soap:Body></soap:Envelope>
+当前第103题
+当前时间: 2024-05-19 00:33:03
+等待0分
+等待后的时间: 2024-05-19 00:33:27
+答题成功<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><TransFileResponse xmlns="http://tempuri.org/"><TransFileResult>{"retval":1,"errmsg":"Error","token":"","data":"{\"us\":{\"username\":\"罗秋梅\",\"lmid\":3,\"lmguid\":\"CS0000002016141136084074524446720\",\"submitshu\":2,\"testscore\":100.0,\"examfs\":15.0,\"studfs\":15.0,\"videorate\":0.0,\"testdate\":\"2024-05-19 00:33:28\",\"usvlst\":[]},\"success\":true,\"bkpa\":null,\"msg\":\"测试成绩已保存。\"}","data1":"","data2":"","modelname":"string","datatype":0}</TransFileResult></TransFileResponse></soap:Body></soap:Envelope>
+当前第105题
+当前时间: 2024-05-19 00:35:58
+等待0分
+等待后的时间: 2024-05-19 00:36:24
+答题成功<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><TransFileResponse xmlns="http://tempuri.org/"><TransFileResult>{"retval":1,"errmsg":"Error","token":"","data":"{\"us\":{\"username\":\"罗秋梅\",\"lmid\":3,\"lmguid\":\"CS0000002016141442386199581954048\",\"submitshu\":2,\"testscore\":100.0,\"examfs\":15.0,\"studfs\":15.0,\"videorate\":0.0,\"testdate\":\"2024-05-19 00:36:24\",\"usvlst\":[]},\"success\":true,\"bkpa\":null,\"msg\":\"测试成绩已保存。\"}","data1":"","data2":"","modelname":"string","datatype":0}</TransFileResult></TransFileResponse></soap:Body></soap:Envelope>
+完成!!!
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/32
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/32\32.cab
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/32\CabTemp
+F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/32删除完成
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/35
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/35\35.cab
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/35\CabTemp
+F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/35删除完成
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/36
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/36\36.cab
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/36\CabTemp
+F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/36删除完成
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/37
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/37\37.cab
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/37\CabTemp
+F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/37删除完成
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/40
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/40\40.cab
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/40\CabTemp
+F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/40删除完成
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/103
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/103\103.cab
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/103\CabTemp
+F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/103删除完成
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/105
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/105\105.cab
+正在删除F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/105\CabTemp
+F:\workspace\csharp\MenMenDaTi_2\MenMenDaTi\bin\Debug\202302064135\3/105删除完成

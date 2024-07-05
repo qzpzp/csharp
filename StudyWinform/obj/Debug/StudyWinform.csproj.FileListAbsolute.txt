@@ -1,0 +1,10 @@
+F:\workspace\csharp\StudyWinform\bin\Debug\StudyWinform.exe.config
+F:\workspace\csharp\StudyWinform\bin\Debug\StudyWinform.exe
+F:\workspace\csharp\StudyWinform\bin\Debug\StudyWinform.pdb
+F:\workspace\csharp\StudyWinform\obj\Debug\StudyWinform.csproj.AssemblyReference.cache
+F:\workspace\csharp\StudyWinform\obj\Debug\StudyWinform.Form1.resources
+F:\workspace\csharp\StudyWinform\obj\Debug\StudyWinform.Properties.Resources.resources
+F:\workspace\csharp\StudyWinform\obj\Debug\StudyWinform.csproj.GenerateResource.cache
+F:\workspace\csharp\StudyWinform\obj\Debug\StudyWinform.csproj.CoreCompileInputs.cache
+F:\workspace\csharp\StudyWinform\obj\Debug\StudyWinform.exe
+F:\workspace\csharp\StudyWinform\obj\Debug\StudyWinform.pdb

@@ -1,0 +1,23 @@
+F:\Code\MenMenDaTi\Common\bin\Debug\Common.dll
+F:\Code\MenMenDaTi\Common\bin\Debug\Common.pdb
+F:\Code\MenMenDaTi\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+F:\Code\MenMenDaTi\Common\obj\Debug\Common.dll
+F:\Code\MenMenDaTi\Common\obj\Debug\Common.pdb
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\bin\Debug\Common.dll
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\bin\Debug\Common.pdb
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\obj\Debug\Common.csprojAssemblyReference.cache
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\obj\Debug\Common.dll
+C:\Users\Docimax\Documents\WeChat Files\WhiteJadeSoup\FileStorage\File\2021-03\新建 360压缩 ZIP 文件\MenMenDaTi\MenMenDaTi\Common\obj\Debug\Common.pdb
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\bin\Debug\Common.dll
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\bin\Debug\Common.pdb
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\obj\Debug\Common.dll
+F:\Code\MenMenDaTi2\MenMenDaTi\Common\obj\Debug\Common.pdb
+F:\workspace\C#\MenMenDaTi\Common\obj\Debug\Common.dll
+F:\workspace\C#\MenMenDaTi\Common\obj\Debug\Common.pdb
+F:\workspace\csharp\MenMenDaTi\Common\bin\Debug\Common.dll
+F:\workspace\csharp\MenMenDaTi\Common\bin\Debug\Common.pdb
+F:\workspace\csharp\MenMenDaTi\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+F:\workspace\csharp\MenMenDaTi\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+F:\workspace\csharp\MenMenDaTi\Common\obj\Debug\Common.dll
+F:\workspace\csharp\MenMenDaTi\Common\obj\Debug\Common.pdb
