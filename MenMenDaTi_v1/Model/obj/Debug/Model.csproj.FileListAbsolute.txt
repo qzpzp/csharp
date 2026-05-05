@@ -20,3 +20,5 @@ F:\workspace\csharp\MenMenDaTi_2\Model\obj\Debug\Model.csproj.AssemblyReference.
 F:\workspace\csharp\MenMenDaTi_2\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
 F:\workspace\csharp\MenMenDaTi_2\Model\obj\Debug\Model.dll
 F:\workspace\csharp\MenMenDaTi_2\Model\obj\Debug\Model.pdb
+F:\data\workspace\csharp\MenMenDaTi_v1\Model\obj\Debug\Model.dll
+F:\data\workspace\csharp\MenMenDaTi_v1\Model\obj\Debug\Model.pdb

@@ -1,0 +1,289 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+    <soap:Body>
+        <TransFile xmlns="http://tempuri.org/">
+            <data>
+                PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48a2Fvc2hpIExpbmtleT0iNUZMenduZjYxYlliTVpuU0dFR0UwaVp6ek0wUXJiV3pPMmh1TmFQaHJZQnJXNFlpa2RVaDhCY1Y4d20yQVBXTW1sWGJjRkEyNzJLZHhIRTVTQi9LTWZzUEdaVlBaY2cvYkluUjJGWVViWE9Dc1RINVZVVWcwdWRBWkJGT3FnM013NmJ0ckNlN09iOUduSUU1QTlxY0VGaDZPUW9iZ2VvTnh4QjNMazJ1NWQ0YWxmdTlBVWhaQWpQbXhrY3FNMGhnbFlMaG52VjNwMWdoNDgzQ1JuT0pDa0VTQnVWWWlCMlMycmpRbi9BbTFYczFkNkhHV2dGY3VoclR6Z0xYZ3JERkQxV3phdHBma3ZvNlViRGVZZ2ozOGhZc293ditKV3U3bjJKYWV0S3hSb2hEK09ISGFGYkhTT0h0cWFwOUZKd3hVbk5EMjFBdVNMRTZzalBSSlB4K0ZHR1NVTTlGZ1gxRzFsTmVNQ3I4eWJQMU9KZWx0aE9qV3JyYnJCRE9wdlNDY1dtbkh5b3ZjbEJWcUx3V2JYNnhRWFpkL0xNdWtSZ1dQajB6a0drZy9Ja2tqK1FSSkZFSWx3PT0iIFRva2VuPSJtYlova3RuSHl2ZVIwY0FETGxURjNJejJZNDJyUHZaOCtLbVh1OTREV0pqd21LbE1qaC9lQ3ZHZFN6Zy9ORW4zZWxHL1JTNlkvNG1xTDhnMWtWL2pnL3FwZkZMN0tpWi8iIFRJVHlwZUluZm9MaXN0PSIiIFRpRmllbGRJbmZvTGlzdD0iIiB2aXNpb249IjEuMS4xMTQuMiIgaXNnYWlqdWFuPSIxIiBzdHVpZD0iMjAyMjE1NTA0MzE1IiBVc2VkVGltZT0iMDA6MDE6NDIiPjxzY29yZSBtaWQ9IjEiIG1fdGl0bGU9IueuoeeQhuaWh+S7tuWSjOaWh+S7tuWkuSIgbXNpZD0iMCIgbXNfdGl0bGU9IiIgc3RfaWR4PSIxIiBzdHlwZT0iMTAwMDEiIHN0dHlwZT0iMDAwMDAwLTE1MCIgdHlwZV9pZD0iNyIgYl9saW49InRydWUiIGJfZ2o9ImZhbHNlIiBxaWQ9IjIyNTMxMDUiIGxpbl9pZD0iVE0wMDAwMDAyMDE2MTQxMDAwMTExNjQ4NDEwOTMzMzQ5NjIxNzYiIHN0dWRhbl9maWxlPSIiIGRlZmFfZmlsZT0iIiBzdF9mcz0iNCIgc3R1ZF9mcz0iNCIga2V5MDE9IiIga2V5MDI9IiIga2V5MDM9IiIga2V5MDQ9IiIga2V5MDU9IiIga2V5MDY9IiIgVElUeXBlSW5mb0xpc3Q9IiIgVGlGaWVsZEluZm9MaXN0PSIiIGlzU3R1RG9uZT0iMSIgLz48c2NvcmUgbWlkPSIxIiBtX3RpdGxlPSLnrqHnkIbmlofku7blkozmlofku7blpLkiIG1zaWQ9IjAiIG1zX3RpdGxlPSIiIHN0X2lkeD0iMiIgc3R5cGU9IjEwMDAxIiBzdHR5cGU9IjAwMDAwMC0xNTAiIHR5cGVfaWQ9IjciIGJfbGluPSJ0cnVlIiBiX2dqPSJmYWxzZSIgcWlkPSIyMjUyMTA0IiBsaW5faWQ9IlRNMDAwMDAwMjAxNjE0MTAwMDExMTY0ODQwODkxMDc3MjM0Njg4IiBzdHVkYW5fZmlsZT0iIiBkZWZhX2ZpbGU9IiIgc3RfZnM9IjQiIHN0dWRfZnM9IjQiIGtleTAxPSIiIGtleTAyPSIiIGtleTAzPSIiIGtleTA0PSIiIGtleTA1PSIiIGtleTA2PSIiIFRJVHlwZUluZm9MaXN0PSIiIFRpRmllbGRJbmZvTGlzdD0iIiBpc1N0dURvbmU9IjEiIC8+PHNjb3JlIG1pZD0iMSIgbV90aXRsZT0i566h55CG5paH5Lu25ZKM5paH5Lu25aS5IiBtc2lkPSIwIiBtc190aXRsZT0iIiBzdF9pZHg9IjMiIHN0eXBlPSIxMDAwMSIgc3R0eXBlPSIwMDAwMDAtMTUwIiB0eXBlX2lkPSI3IiBiX2xpbj0idHJ1ZSIgYl9naj0iZmFsc2UiIHFpZD0iMjI0MTEwNyIgbGluX2lkPSJUTTAwMDAwMDIwMTYxNDEwMDAxMTE2NDgzOTgzNjQ5MDc5NzA1NiIgc3R1ZGFuX2ZpbGU9IiIgZGVmYV9maWxlPSIiIHN0X2ZzPSI0IiBzdHVkX2ZzPSI0IiBrZXkwMT0iIiBrZXkwMj0iIiBrZXkwMz0iIiBrZXkwND0iIiBrZXkwNT0iIiBrZXkwNj0iIiBUSVR5cGVJbmZvTGlzdD0iIiBUaUZpZWxkSW5mb0xpc3Q9IiIgaXNTdHVEb25lPSIxIiAvPjxzY29yZSBtaWQ9IjEiIG1fdGl0bGU9IueuoeeQhuaWh+S7tuWSjOaWh+S7tuWkuSIgbXNpZD0iMCIgbXNfdGl0bGU9IiIgc3RfaWR4PSI0IiBzdHlwZT0iMTAwMDEiIHN0dHlwZT0iMDAwMDAwLTE1MCIgdHlwZV9pZD0iNyIgYl9saW49InRydWUiIGJfZ2o9ImZhbHNlIiBxaWQ9IjIyNDExMDMiIGxpbl9pZD0iVE0wMDAwMDAyMDE2MTQxMDAwMTExNjQ4MzgwMDk0MDU4MzczMTIiIHN0dWRhbl9maWxlPSIiIGRlZmFfZmlsZT0iIiBzdF9mcz0iNCIgc3R1ZF9mcz0iNCIga2V5MDE9IiIga2V5MDI9IiIga2V5MDM9IiIga2V5MDQ9IiIga2V5MDU9IiIga2V5MDY9IiIgVElUeXBlSW5mb0xpc3Q9IiIgVGlGaWVsZEluZm9MaXN0PSIiIGlzU3R1RG9uZT0iMSIgLz48c2NvcmUgbWlkPSIxIiBtX3RpdGxlPSLnrqHnkIbmlofku7blkozmlofku7blpLkiIG1zaWQ9IjAiIG1zX3RpdGxlPSIiIHN0X2lkeD0iNSIgc3R5cGU9IjEwMDAxIiBzdHR5cGU9IjAwMDAwMC0xNTAiIHR5cGVfaWQ9IjciIGJfbGluPSJ0cnVlIiBiX2dqPSJmYWxzZSIgcWlkPSIyMjMxMTE1IiBsaW5faWQ9IlRNMDAwMDAwMjAxNjE0MTAwMDExMTY0ODM3MDc0NDA3Mzk1MzI4IiBzdHVkYW5fZmlsZT0iIiBkZWZhX2ZpbGU9IiIgc3RfZnM9IjQiIHN0dWRfZnM9IjQiIGtleTAxPSIiIGtleTAyPSIiIGtleTAzPSIiIGtleTA0PSIiIGtleTA1PSIiIGtleTA2PSIiIFRJVHlwZUluZm9MaXN0PSIiIFRpRmllbGRJbmZvTGlzdD0iIiBpc1N0dURvbmU9IjEiIC8+PC9rYW9zaGk+
+            </data>
+            <pa>
+                OGixmpSZ55ykSQ721XdfQ8AhjjgG%2b0nm1afP%2fcLkv3ItEkL%2bSQkuWgcF2zyciwDVt5Zwfuxe%2bwLFyDoOTxqNNWXtJok%2f%2bzEz9Qe00FETkvwzIYvYtxgBgZe7HIEk6GVOncK94ysdip%2b1i%2fa1sckPGPInuMVLzxiSSModr%2bGSTdYrdkXkgLioWEQx7wFz5lB6EZLDP%2fZ2t6AkdVwHeQjxh101lhd0xF6cDfFr8tfq4AsMsDv5%2b00aa9Rm6rtDYRfu2T5UmtoJFmD6TDez%2fQCf1YigwZH6ovRTFfhcujJyj4bjM2tZYPM8eShBSl1LU%2flbsFgp2nkpF4K0xqjF0S5JM0xuRbGQOXCYgEV8AW5PqfP65ekqD25EIayRefEG91vVrJOPFUkfF7G8lJ1RNH%2fL5H5aTH%2bM9ACHUR8%2bRKM6VBX46a7rykvDgiHEJI6m%2bBQY8fK5YR4C6roAhozd5UnCOHiXBwQ4OJxhU5JN8xTPn0VvqhqlXnPxtTggRRMG76B0Q2ycTJCwp%2bgcngUdkAufgTf2C1mpExlhTtoK8SN%2fqQAPqjPDnAtwe9iH367RFyxugDy71GijBC9ZZy4vUg7CBk%2bFysMgJHcKbwTPRcPpO4K9IIyPegaRpccG%2fFjpzDbGmlyDS4y%2fRQLDJfWW6kWUX%2bs5EWkvZujbzQZRki0x2%2beS6djCv6pmYDNhY%2bVa%2bCr6nwL0fDG0o%2bJkUcXz3eazdSD%2bRZW7lYLxJQVhGWRnXDScwJSI%2fdArdGKTUoKTY3oF7akDf0t4DTTTTmJT9ax%2bOTxWzY%2fLnpwBbeOd1KAxhrzuuPMEqXZTlwfgXNv94H8DlC2Q887mV2fAjyAmbbB4gVLYgBGX3NTu9oFV5zEIxhzvLp8F2t41%2fi6I6JUDzi2omuBuDmOx4gdeU8wt5b10Iw%3d%3d
+            </pa>
+        </TransFile>
+    </soap:Body>
+</soap:Envelope>
+
+
+        string postXml =
+        <?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope"
+                                                             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                             xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<soap:Body>
+    <TransFile xmlns="http://tempuri.org/">
+        <data>{0}</data>
+        <pa>{1}</pa>
+    </TransFile>
+</soap:Body>
+</soap:Envelope>
+
+
+        <?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope"
+                                                             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                             xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<soap:Body>
+    <TransFile xmlns="http://tempuri.org/">
+        <data>
+            77u/VUVzREJDMEFDUUFJQUdObFQxbjd5ZDFJLy8vLy8vLy8vLzhEQUJRQWJHbHVBUUFRQUljTEFBQUFBQUFBV2dRQUFBQUFBQURwODd4eWo1bktGZnNsUGM2VHJPNGJtOFhteXUyMUpDQXkyL1lVWDJPaUpzenZzMStzdnpaRHFzbHN4RFU1QzduWFZjZUJsUjlLb1dDSFZjMStOKzRoU2UzM0wzVTNxekVzdFVWZkpiTkNRQ0h5bGcwK3ZuakQyOXVKN3MvY0pQSU50YUVRcVhDbVUyV3dHY0xNSW9jMnNNeVk5R1IxZ0tRN29FeXhtVGpLYWNENEVHbWRYcTlPOU5KZ2VVcjB3V2xKM3VCSmRRVHNSeThrMkJWSG94V2RCZUZpVklGci8wdmdjdENxRUk0d3lzRy9sRDA3N2tOaVpvWm4vQVpHVGRoS0x3cGJBemtIT1hNWHdGM2JLZ1Q3YVBraCtYM0dJYVJEN1BjaGgzeFdaTUxROUxlb0VRdmFBQ3FLMElHLzlSS0piY0grZWlYZFVTVmNLc3N1aXZzeVMzWnhlRzJxYXlhL2lKOTAyT3hsbjU3VkhtZmFLYnYyZFpCclBsYjUzVDczM3lpRjlvQkZGQ3NpbW1BYkVRWXlZRXp5cGExbmpXSHBsRVFQOXR3YVRwcHU3ZmtNZ3pqRmUrQ0NTYXl4NFRMMklaRTlRSFYrVldLMGlKUmE5TmZQRXo5aFFWWTFkY1VjSjRNSy9JSFdveUpUQXNLTms1OWdrUjJpY2U1WTgxRVFkeEpjSG04dlI5WGdvVnJOZ1M4UVFLME5xdGgvOVFETFJkK2g2Y3JQSFlubVhaVnYxQVo0bXp4dWx0WGJFL1BMelYwZEFha3R3aU56cGI1dUlocWxndm1Hd3MyRDlsdVJMd2tzald2VWNTcFNhd1dKaTIxdFdPOWZEbmh6aVc2M0JzQkNXV0RGZzJrTHRicWRwM013ZEErLzQ5QVhVZzNSNXN1K3phM2ZqNGVLVktzejFVblVTQTJHcGFXbWpCR2w0aXRBYWVKNVRMV1VVNTFoS2x1MSsvRHBKQVA0SGhuZGZqMm5PNit3dkhnU1Z4MGFWRDFQTnE1Sk5NVkhaSkQxbFc3eUJqZjZySUNZajd3T2RXQUYyNEtUV0h0ZHlhdnM4SVE4Mit3U1c0NDk4eTZtWFd4VmlPQkhTT1lJYzFKYWRoQUpUbzNOUzFEYXVsN1Qxelk5azYwU1FhMlUyaGNzbnUrYllxVkU0M09mTFAxNVdqNW9pVjRGL1ZseC9zaUU0alh6aWx3YmlKc25RdmY2N25NYmxURVR3bGxralhEYXViSGVra0svRW93VmxQcElIcjUyVGY4Y1krTkw5Zy9UY05zYU0rU1poWk9uR25NTmJDbkZVWGZ2ZE53MUNEcVZwalgydTBPblJlUmtGRHI4RXJwL1A3WjQvYVFEc3lZTFJXcUp4dFFoNUJ0ek9RaHZWMkhlSU1RczZBbytjbkVDdU43enJqUDFVYmZzcVFzZnprZ1ZrSjRYUFdVM1Rtc1RQSzMwRjdWOWNNZ3RRdHdtbUl6OVNhVkptUzNqS3VzVmpMTm9PMURoM1QvaUM4RmpTejM0Z05DdGlkRjcvTUVLbjh0OE5BK0tUNHdXNWJYdnI0YlF6cjllbWhnOHhlb0xudHFqRWpBM2ZTeVNUZlRrRUtxWWloUWJnamFsb3dQMGVicmhOZi9FWllUU05wNzVwOStsc0lkbE1QZ1ZlNEdubjhxbG4wMVNkbGU0Nk15RXFsOERSNVVoSnNDbE9TYk9DWTBMelVaQ2FnaEZwalN3ZGIvUnVCa1k2Sko1bDBySk5zaWI4Mm1aQWJnekxIbFdHYy9PM0ZiRFBYQUFlVFp6OXNMaE12VmJjTDlHM0tJOUtCZE9rc3FXbmRDK0tqemV6YTVwdUVGcHlaU0t6eFhOelFlWHFvNTNhNDRkYXpqZjZXbU9vWXVWY2FERUFDYjBITU1JR3ZCeTlrV3NWdXJBZ2hZUWtBZFBDSUJCOU41aURpbUxMaVkyalRSdXJXd1BRMHZrYW0vdjh6cWhVRXNIQ1B2SjNVaGFCQUFBQUFBQUFJY0xBQUFBQUFBQVVFc0JBak1BTFFBSkFBZ0FZMlZQV2Z2SjNVai8vLy8vLy8vLy93TUFGQUFBQUFBQUFBQUFBQUFBQUFBQUFHeHBiZ0VBRUFDSEN3QUFBQUFBQUZvRUFBQUFBQUFBVUVzRkJnQUFBQUFCQUFFQVJRQUFBS2NFQUFBQUFBPT0=
+            77u/VUVzREJDMEFDUUFJQUthelVGbEFLR25GLy8vLy8vLy8vLzhEQUJRQWJHbHVBUUFRQUljTEFBQUFBQUFBVVFRQUFBQUFBQUJjZTlRSGhjV1l1TWh5dXRlOEJXUEVYU3lzRFN5M2IzMmtQRXNNaHFqa245Y1hTWU1Sa2xud1pZL3FsT3I3Ui9GUklOL2NoK0t1SUFHNkdYTmtackN4WTNYRENXSlVjNmZndVA0Y2NPSG5rMDNtVklJTVB2KzJYMjMwN1E4UVVOU29sSWtQbW9WWHJMSFgrWFFzekN5NGZRL2k1d0ZPbDhXT0NvWkFWT0JCYWRwZDY5d2MzQkxQaFlJSmZBbG1hRHhSYThiL2d4S3BzYjdIL3ZBaWYzQzJiR1hPcmU4YjcyZE9nalVPa1VxRi9hdlVEM3lnTGx6R3NieklZSEg4bWNaNExLeDVUNWorSklwVWZhdExYcjVPTEI2MGF1YU5EYzdJMndnMDZtOHcwWWZRWU5OV1ZqSjNTL2NQTG5YdmhML001cEtUZFBMOW5GL3BBNlF2aXhpUjFXV3lhVm9mNVFHTFVzaFdrWXozNDltWnJwVUF0Sit2YlB5am5kUkVjUjRhNmJsM2U0ek4rMURxZVozMGlrVFJQTjdZRk1FQk9lNlBIbTE3NUNCUTdySm5vYmVBd29TVzRBU2JKakJVSE5JOVpBRGtJNHVDbGJvQzFsbzk3Rk5XMU5OcWxoTUZFR3dadWRlRnZ0UGY3cHhZT3pLQzNKc1RkWEcwU2pyZDRuUzh1TmV3TlZUMjlyN1VZenJYcm0vNTNYcDJ1S3BwT3FTRTdzdWVTcHJvNnkzeVFVV1ZwZE9zOGhVNzhTeDNyNEZvOHN3cWw5cXhWaU41aDQ1MklnWG5DemhKRE9oYkNaaUhpUTdnanBGb2FoNW1pY0hVbUtTWG84VE1sU1ZyZCtVVUp1V2J3VkVsUEpKaE5nL2N0ekxIYWVmM1BKb1pSRlRIODZxSG92UTlmYlFrOXBJOFFzRFpsVGk2emo2c3JxMmRuaGd5K2tWSThENHZNZXBDNG1IZHp3WUF5QjhIQW1TeFo5NW80YkZxZ2dlbWdOeEtXYnN4aEVrdldhME50bFNpOTVyNUJ2WndzZDRJYVlac2d4d0lIRDBrZWRDT3I2N3pnbEhvSVlLQjNMVHM2a3RCMTBXcWt5NXdObit3U28xS0ZUYUNhYnVOSm1JRXNYMDZmVm1iUTRwS0pKREllekRaN1dncTVmN3ZROHNnTUlydHR1bkQyS0hXRzJZZTFCOE56akFyTTllRWRTZWNTM0I4VmhVQ1ZBOGFwTjFzeWJCMkR3eXI3bUEwd1FkUFA5S2FNTGtJZU5iNkpzM1dadC9Pa1M5L2IxSTBHcVo5THRtczFCaHBtOWFDd1RXTk1udEJ1azZDS3lJRVNrVTNPN241eVFYTWI1N2NzbDVDMzVsK3liKzYzb25hc29vSllPRHMyTmlVSEt1VThxcE1RNUlEQzVDYVMwcy9sWFJZTXF0NG1LcjZXdUlsNkpza3RoY1h3VWVERVIzbjZtVzA1NFdNbkRic0VEdlRucjM3Q0Rsdlo4VThyTWxkWFhDbkpmS2kvZ2syRS9EWDU1TFBDMTVybzd6aUVHcTc0b0pRT09VY3RxaTdoU3p1N29XaEFiQUVReEo1bWp6Mk1icVB2Q3VhUVIvS21IWjIrcTdOQlNnRXNYS1FPaXlHM2QxM2VEcklaMGxjbnZRMnJSb2FWblRRbytTNVk0ZTJjSk1iOWVOS3htZVM2NVRDU2l3R0JlQ0FYMFJpUHpFSG5BVEFNNndtSzZWQ2ovVTl5dGZRcGM2bHpZRFg4WHN6RXlwZzF5UGFYTjZLL0FKenNReGxaWVpodTkxcVpyS1J0VmtrcWh0V2VBY3h0V2FaQ1FPSllqTFdSOFVieVlCRnovZWpPVmNPcG02MER0b3BsZytoTnBMMzFiUnJXU1FDNE1jWWJrYWp2amdoa2s3a3Z6L2NzdXNhL1Joazl0eU5tL1AyaVRvcjdCbzZ5NmVOd2wxbWhUaVFVRXNIQ0VBb2FjVlJCQUFBQUFBQUFJY0xBQUFBQUFBQVVFc0JBak1BTFFBSkFBZ0Fwck5RV1VBb2FjWC8vLy8vLy8vLy93TUFGQUFBQUFBQUFBQUFBQUFBQUFBQUFHeHBiZ0VBRUFDSEN3QUFBQUFBQUZFRUFBQUFBQUFBVUVzRkJnQUFBQUFCQUFFQVJRQUFBSjRFQUFBQUFBPT0=
+        </data>
+        <pa>
+            OGixmpSZ55ykSQ721XdfQ8AhjjgG%2b0nm1afP%2fcLkv3ItEkL%2bSQkuWgcF2zyciwDVt5Zwfuxe%2bwLFyDoOTxqNNWXtJok%2f%2bzEz9Qe00FETkvwzIYvYtxgBgZe7HIEk6GVOncK94ysdip%2b1i%2fa1sckPGPInuMVLzxiSSModr%2bGSTdYrdkXkgLioWEQx7wFz5lB6EZLDP%2fZ2t6AkdVwHeQjxh101lhd0xF6cDfFr8tfq4AsMsDv5%2b00aa9Rm6rtDYRfu2T5UmtoJFmD6TDez%2fQCf1YigwZH6ovRTFfhcujJyj4bjM2tZYPM8eShBSl1LU%2flbsFgp2nkpF4K0xqjF0S5JM0xuRbGQOXCYgEV8AW5PqfP65ekqD25EIayRefEG91vVrJOPFUkfF7G8lJ1RNH%2fL5H5aTH%2bM9ACHUR8%2bRKM6VBX46a7rykvDgiHEJI6m%2bBQY8fK5YR4C6roAhozd5UnCOHiXBwQ4OJxhU5JN8xTPn0VvqhqlXnPxtTggRRMG76B0Q2ycTJCwp%2bgcngUdkAufgTf2C1mpExlhTtoK8SN%2fqQAPqjPDnAtwe9iH367RFyxugDy71GijBC9ZZy4vUg7CBk%2bFysMgJHcKbwTPRcPpO4K9IIyPegaRpccG%2fFjpzDbGmlyDS4y%2fRQJDtKsqZePWGrWLssD%2fqXnEkP%2fSGUtMm5berwzFSEYfHXKOBfVCyD8ETrLkjHya2c8Hncd0pGuSKFOxveY1yBVUXp1eTsa8HWsoguXNxaWHJEItmoSOz63NKwqoUZsiQX%2fC0EcrhXoErmvVNcMl8XbJAmCnBIYRSZrmoAhdm5k0aIp2%2fiowI0vpPGc8WZ%2fLaEQPfBeV7n%2foaNOe3TnZwrs%2bQ57V7tA8m2TThSsQeme%2fGwx74%2bk7NTIbV3Jkwff1uC%2bYlYqdAtUndg%3d%3d
+            
+        </pa>
+    </TransFile>
+</soap:Body>
+</soap:Envelope>
+
+
+        UEsDBC0ACQAIAGNlT1n7yd1I//////////8DABQAbGluAQAQAIcLAAAAAAAAWgQAAAAAAADp87xyj5nKFfslPc6TrO4bm8Xmyu21JCAy2/YUX2OiJszvs1+svzZDqslsxDU5C7nXVceBlR9KoWCHVc1+N+4hSe33L3U3qzEstUVfJbNCQCHylg0+vnjD29uJ7s/cJPINtaEQqXCmU2WwGcLMIoc2sMyY9GR1gKQ7oEyxmTjKacD4EGmdXq9O9NJgeUr0wWlJ3uBJdQTsRy8k2BVHoxWdBeFiVIFr/0vgctCqEI4wysG/lD077kNiZoZn/AZGTdhKLwpbAzkHOXMXwF3bKgT7aPkh+X3GIaRD7Pchh3xWZMLQ9LeoEQvaACqK0IG/9RKJbcH+eiXdUSVcKssuivsyS3ZxeG2qaya/iJ902Oxln57VHmfaKbv2dZBrPlb53T733yiF9oBFFCsimmAbEQYyYEzypa1njWHplEQP9twaTppu7fkMgzjFe+CCSayx4TL2IZE9QHV+VWK0iJRa9NfPEz9hQVY1dcUcJ4MK/IHWoyJTAsKNk59gkR2ice5Y81EQdxJcHm8vR9XgoVrNgS8QQK0Nqth/9QDLRd+h6crPHYnmXZVv1AZ4mzxultXbE/PLzV0dAaktwiNzpb5uIhqlgvmGws2D9luRLwksjWvUcSpSawWJi21tWO9fDnhziW63BsBCWWDFg2kLtbqdp3MwdA+/49AXUg3R5su+za3fj4eKVKsz1UnUSA2GpaWmjBGl4itAaeJ5TLWUU51hKlu1+/DpJAP4Hhndfj2nO6+wvHgSVx0aVD1PNq5JNMVHZJD1lW7yBjf6rICYj7wOdWAF24KTWHtdyavs8IQ82+wSW4498y6mXWxViOBHSOYIc1JadhAJTo3NS1Daul7T1zY9k60SQa2U2hcsnu+bYqVE43OfLP15Wj5oiV4F/Vlx/siE4jXzilwbiJsnQvf67nMblTETwllkjXDaubHekkK/EowVlPpIHr52Tf8cY+NL9g/TcNsaM+SZhZOnGnMNbCnFUXfvdNw1CDqVpjX2u0OnReRkFDr8Erp/P7Z4/aQDsyYLRWqJxtQh5BtzOQhvV2HeIMQs6Ao+cnECuN7zrjP1UbfsqQsfzkgVkJ4XPWU3TmsTPK30F7V9cMgtQtwmmIz9SaVJmS3jKusVjLNoO1Dh3T/iC8FjSz34gNCtidF7/MEKn8t8NA+KT4wW5bXvr4bQzr9emhg8xeoLntqjEjA3fSySTfTkEKqYihQbgjalowP0ebrhNf/EZYTSNp75p9+lsIdlMPgVe4Gnn8qln01Sdle46MyEql8DR5UhJsClOSbOCY0LzUZCaghFpjSwdb/RuBkY6JJ5l0rJNsib82mZAbgzLHlWGc/O3FbDPXAAeTZz9sLhMvVbcL9G3KI9KBdOksqWndC+Kjzeza5puEFpyZSKzxXNzQeXqo53a44dazjf6WmOoYuVcaDEACb0HMMIGvBy9kWsVurAghYQkAdPCIBB9N5iDimLLiY2jTRurWwPQ0vkam/v8zqhUEsHCPvJ3UhaBAAAAAAAAIcLAAAAAAAAUEsBAjMALQAJAAgAY2VPWfvJ3Uj//////////wMAFAAAAAAAAAAAAAAAAAAAAGxpbgEAEACHCwAAAAAAAFoEAAAAAAAAUEsFBgAAAAABAAEARQAAAKcEAAAAAA==
+
+        ----------
+
+
+<kaoshi title="" 管理文件和文件夹"" test_time=""1:0:00""><type_id>
+<value>1</value>
+</type_id><module idx=""1"" b_msub=""0"" isfullwin=""0"" title=""Window"" desc=""""><msub
+idx=""1"" title=""Window"" desc="""" b_rnd=""0"" type_id=""7"" stype=""10001"" sttype=""000000-150"" lab_name=""st"" st_shu=""5"" st_fs=""20""><st
+st_graph=""0"" st_idx=""1"" qid=""2253105"" lin_id=""TM000000201614100011164841093334962176"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+ldIGh25awllbEvJJ0v9+bYfVwLJcoZFZ7Ce8KT9oMAMNqUrM1zMFjKCK3ZIadQul/SECrawixqgU2MB1w06aje6we0xsaHLf1i/Vi0XmPSWBx7O6xZbxMz8f4ZXEw1We
+</st_text></st><st
+st_graph=""0"" st_idx=""2"" qid=""2252104"" lin_id=""TM000000201614100011164840891077234688"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+ldIGh25awlnCmjU9o9Wa+0soTsh3NSfZ5UfSu9T1W4f/BrAVouHptGLNoK/2AUe/2UmCF5WAVFkCkuuwQmKpQoGOx2LmeTXgu6gIM/KJJ2WbODq8KofCUXc94BJIoj08
+</st_text></st><st
+st_graph=""0"" st_idx=""3"" qid=""2241107"" lin_id=""TM000000201614100011164839836490797056"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+YL4E4Ic9q+hk/E9q2Ad7SM/SIyxPq1UWjK7HCCPRR5XJrGLdbvjWxJYrxrIk5ibSO+Dm7SkKrVxVhUDnPHhoAp+45Uz6gmU4t8P1sUQag3fxHOjbORRMxSJCfazEK4RGfl6rLQzdDDo=
+</st_text></st><st
+st_graph=""0"" st_idx=""4"" qid=""2241103"" lin_id=""TM000000201614100011164838009405837312"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+ldIGh25awll3zZ+OqZcsYO9WUrMcm4vgAR9GdC3y9wAGLpuYUKYCS6Jt7U/76GXEfj7KS1IdAbnl9A1MEVeqU91O92bP6oKUlHG9+pr8Pkdmhrst84ddfOU5Wj50N42lyak/IEUL8gmmu/GNfdW8DSoRY78lkr6lgGFYfx7/hIjp9MiwAb/aBPV5Nw+YSq3teClDod/bbdSoiwLTKkphiA==
+</st_text></st><st
+st_graph=""0"" st_idx=""5"" qid=""2231115"" lin_id=""TM000000201614100011164837074407395328"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+YL4E4Ic9q+hk/E9q2Ad7SM/SIyxPq1UWtuQLc+K8qe+qIiKQrI80Cs/TYf5uRWB7lR6vsuoepkeI580KdgU3AT2wlc4xOSvfqHIoEjxc4tu4YZK+Qw0hrF6RP00jjOEivJqs9z1AhTHQGXWAhMRM8g==
+</st_text></st></msub></module></kaoshi>
+
+        ----
+<type_id>
+<value>1</value>
+</type_id><module idx=""1"" b_msub=""0"" isfullwin=""0"" title=""Window"" desc=""""><msub
+idx=""1"" title=""Window"" desc="""" b_rnd=""0"" type_id=""7"" stype=""10001"" sttype=""000000-150"" lab_name=""st"" st_shu=""5"" st_fs=""20""><st
+st_graph=""0"" st_idx=""1"" qid=""2253105"" lin_id=""TM000000201614100011164841093334962176"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+ldIGh25awllbEvJJ0v9+bYfVwLJcoZFZ7Ce8KT9oMAMNqUrM1zMFjKCK3ZIadQul/SECrawixqgU2MB1w06aje6we0xsaHLf1i/Vi0XmPSWBx7O6xZbxMz8f4ZXEw1We
+</st_text></st><st
+st_graph=""0"" st_idx=""2"" qid=""2252104"" lin_id=""TM000000201614100011164840891077234688"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+ldIGh25awlnCmjU9o9Wa+0soTsh3NSfZ5UfSu9T1W4f/BrAVouHptGLNoK/2AUe/2UmCF5WAVFkCkuuwQmKpQoGOx2LmeTXgu6gIM/KJJ2WbODq8KofCUXc94BJIoj08
+</st_text></st><st
+st_graph=""0"" st_idx=""3"" qid=""2241107"" lin_id=""TM000000201614100011164839836490797056"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+YL4E4Ic9q+hk/E9q2Ad7SM/SIyxPq1UWjK7HCCPRR5XJrGLdbvjWxJYrxrIk5ibSO+Dm7SkKrVxVhUDnPHhoAp+45Uz6gmU4t8P1sUQag3fxHOjbORRMxSJCfazEK4RGfl6rLQzdDDo=
+</st_text></st><st
+st_graph=""0"" st_idx=""4"" qid=""2241103"" lin_id=""TM000000201614100011164838009405837312"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+ldIGh25awll3zZ+OqZcsYO9WUrMcm4vgAR9GdC3y9wAGLpuYUKYCS6Jt7U/76GXEfj7KS1IdAbnl9A1MEVeqU91O92bP6oKUlHG9+pr8Pkdmhrst84ddfOU5Wj50N42lyak/IEUL8gmmu/GNfdW8DSoRY78lkr6lgGFYfx7/hIjp9MiwAb/aBPV5Nw+YSq3teClDod/bbdSoiwLTKkphiA==
+</st_text></st><st
+st_graph=""0"" st_idx=""5"" qid=""2231115"" lin_id=""TM000000201614100011164837074407395328"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+YL4E4Ic9q+hk/E9q2Ad7SM/SIyxPq1UWtuQLc+K8qe+qIiKQrI80Cs/TYf5uRWB7lR6vsuoepkeI580KdgU3AT2wlc4xOSvfqHIoEjxc4tu4YZK+Qw0hrF6RP00jjOEivJqs9z1AhTHQGXWAhMRM8g==
+</st_text></st></msub></module>
+        --
+        <?xml version="1.0" encoding="UTF-8"?><kaoshi
+Linkey="5FLzwnf61bYbMZnSGEGE0iZzzM0QrbWzO2huNaPhrYBrW4YikdUh8BcV8wm2APWMmlXbcFA272KdxHE5SB/KMfsPGZVPZcg/bInR2FYUbXOCsTH5VUUg0udAZBFOqg3Mw6btrCe7Ob9GnIE5A9qcEFh6OQobgeoNxxB3Lk2u5d4alfu9AUhZAjPmxkcqM0hglYLhnvV3p1gh483CRnOJCkESBuVYiB2S2rjQn/Am1Xs1d6HGWgFcuhrTzgLXgrDFD1Wzatpfkvo6UbDeYgj38hYsowv+JWu7n2JaetKxRohD+OHHaFbHSOHtqap9FJwxUnND21AuSLE6sjPRJPx+FGGSUM9FgX1G1lNeMCr8ybP1OJelthOjWrrbrBDOpvSCcWmnHyovclBVqLwWbX6xQXZd/LMukRgWPj0zkGkg/Ikkj+QRJFEIlw=="
+Token="mbZ/ktnHyveR0cADLlTF3Iz2Y42rPvZ8+KmXu94DWJjwmKlMjh/eCvGdSzg/NEn3elG/RS6Y/4mqL8g1kV/jg/qpfFL7KiZ/"
+TITypeInfoList="" TiFieldInfoList="" vision="1.1.114.2" isgaijuan="1" stuid="202215504315" UsedTime="00:01:42">
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="1" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2253105" lin_id="TM000000201614100011164841093334962176" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="2" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2252104" lin_id="TM000000201614100011164840891077234688" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="3" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2241107" lin_id="TM000000201614100011164839836490797056" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="4" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2241103" lin_id="TM000000201614100011164838009405837312" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="5" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2231115" lin_id="TM000000201614100011164837074407395328" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+</kaoshi>
+
+
+        "<msub
+idx=""1"" title=""Window"" desc="""" b_rnd=""0"" type_id=""7"" stype=""10001"" sttype=""000000-150"" lab_name=""st"" st_shu=""5"" st_fs=""20""><st
+st_graph=""0"" st_idx=""1"" qid=""2253105"" lin_id=""TM000000201614100011164841093334962176"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+ldIGh25awllbEvJJ0v9+bYfVwLJcoZFZ7Ce8KT9oMAMNqUrM1zMFjKCK3ZIadQul/SECrawixqgU2MB1w06aje6we0xsaHLf1i/Vi0XmPSWBx7O6xZbxMz8f4ZXEw1We
+</st_text></st><st
+st_graph=""0"" st_idx=""2"" qid=""2252104"" lin_id=""TM000000201614100011164840891077234688"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+ldIGh25awlnCmjU9o9Wa+0soTsh3NSfZ5UfSu9T1W4f/BrAVouHptGLNoK/2AUe/2UmCF5WAVFkCkuuwQmKpQoGOx2LmeTXgu6gIM/KJJ2WbODq8KofCUXc94BJIoj08
+</st_text></st><st
+st_graph=""0"" st_idx=""3"" qid=""2241107"" lin_id=""TM000000201614100011164839836490797056"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+YL4E4Ic9q+hk/E9q2Ad7SM/SIyxPq1UWjK7HCCPRR5XJrGLdbvjWxJYrxrIk5ibSO+Dm7SkKrVxVhUDnPHhoAp+45Uz6gmU4t8P1sUQag3fxHOjbORRMxSJCfazEK4RGfl6rLQzdDDo=
+</st_text></st><st
+st_graph=""0"" st_idx=""4"" qid=""2241103"" lin_id=""TM000000201614100011164838009405837312"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+ldIGh25awll3zZ+OqZcsYO9WUrMcm4vgAR9GdC3y9wAGLpuYUKYCS6Jt7U/76GXEfj7KS1IdAbnl9A1MEVeqU91O92bP6oKUlHG9+pr8Pkdmhrst84ddfOU5Wj50N42lyak/IEUL8gmmu/GNfdW8DSoRY78lkr6lgGFYfx7/hIjp9MiwAb/aBPV5Nw+YSq3teClDod/bbdSoiwLTKkphiA==
+</st_text></st><st
+st_graph=""0"" st_idx=""5"" qid=""2231115"" lin_id=""TM000000201614100011164837074407395328"" st_fs=""4"" da_rnd=""0"" st_pretest=""1""><st_text>
+YL4E4Ic9q+hk/E9q2Ad7SM/SIyxPq1UWtuQLc+K8qe+qIiKQrI80Cs/TYf5uRWB7lR6vsuoepkeI580KdgU3AT2wlc4xOSvfqHIoEjxc4tu4YZK+Qw0hrF6RP00jjOEivJqs9z1AhTHQGXWAhMRM8g==
+</st_text></st></msub>"
+        ----
+
+        <?xml version="1.0" encoding="UTF-8"?>
+<kaoshi>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="1" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2253105" lin_id="TM000000201614100011164841093334962176" studan_file=""
+       defa_file="" st_fs="4" stud_fs="0" key01="" key02="" key03="" key04="" key05="" key06=""/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="2" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2252104" lin_id="TM000000201614100011164840891077234688" studan_file=""
+       defa_file="" st_fs="4" stud_fs="0" key01="" key02="" key03="" key04="" key05="" key06=""/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="3" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2241107" lin_id="TM000000201614100011164839836490797056" studan_file=""
+       defa_file="" st_fs="4" stud_fs="0" key01="" key02="" key03="" key04="" key05="" key06=""/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="4" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2241103" lin_id="TM000000201614100011164838009405837312" studan_file=""
+       defa_file="" st_fs="4" stud_fs="0" key01="" key02="" key03="" key04="" key05="" key06=""/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="5" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2231115" lin_id="TM000000201614100011164837074407395328" studan_file=""
+       defa_file="" st_fs="4" stud_fs="0" key01="" key02="" key03="" key04="" key05="" key06=""/>
+</kaoshi>
+
+        交卷前
+<score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""1"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2253105"" lin_id=""TM000000201614100011164841093334962176"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""2"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2252104"" lin_id=""TM000000201614100011164840891077234688"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""3"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2241107"" lin_id=""TM000000201614100011164839836490797056"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""4"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2241103"" lin_id=""TM000000201614100011164838009405837312"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""5"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2231115"" lin_id=""TM000000201614100011164837074407395328"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" />
+
+
+        完后
+        <?xml version="1.0" encoding="UTF-8"?><kaoshi
+Linkey="5FLzwnf61bYbMZnSGEGE0iZzzM0QrbWzO2huNaPhrYBrW4YikdUh8BcV8wm2APWMmlXbcFA272KdxHE5SB/KMfsPGZVPZcg/bInR2FYUbXOCsTH5VUUg0udAZBFOqg3Mw6btrCe7Ob9GnIE5A9qcEFh6OQobgeoNxxB3Lk2u5d4alfu9AUhZAjPmxkcqM0hglYLhnvV3p1gh483CRnOJCkESBuVYiB2S2rjQn/Am1Xs1d6HGWgFcuhrTzgLXgrDFD1Wzatpfkvo6UbDeYgj38hYsowv+JWu7n2JaetKxRohD+OHHaFbHSOHtqap9FJwxUnND21AuSLE6sjPRJPx+FGGSUM9FgX1G1lNeMCr8ybP1OJelthOjWrrbrBDOpvSCcWmnHyovclBVqLwWbX6xQXZd/LMukRgWPj0zkGkg/Ikkj+QRJFEIlw=="
+Token="mbZ/ktnHyveR0cADLlTF3Iz2Y42rPvZ8+KmXu94DWJjwmKlMjh/eCvGdSzg/NEn3elG/RS6Y/4mqL8g1kV/jg/qpfFL7KiZ/"
+TITypeInfoList="" TiFieldInfoList="" vision="1.1.114.2" isgaijuan="1" stuid="202215504315" UsedTime="00:01:42">
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="1" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2253105" lin_id="TM000000201614100011164841093334962176" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="2" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2252104" lin_id="TM000000201614100011164840891077234688" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="3" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2241107" lin_id="TM000000201614100011164839836490797056" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="4" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2241103" lin_id="TM000000201614100011164838009405837312" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+<score mid="1" m_title="管理文件和文件夹" msid="0" ms_title="" st_idx="5" stype="10001" sttype="000000-150" type_id="7"
+       b_lin="true" b_gj="false" qid="2231115" lin_id="TM000000201614100011164837074407395328" studan_file=""
+       defa_file="" st_fs="4" stud_fs="4" key01="" key02="" key03="" key04="" key05="" key06="" TITypeInfoList=""
+       TiFieldInfoList="" isStuDone="1"/>
+</kaoshi>
+        ----
+        OuterXml
+<kaoshi
+Linkey=""5FLzwnf61bYbMZnSGEGE0iZzzM0QrbWzO2huNaPhrYBrW4YikdUh8BcV8wm2APWMmlXbcFA272KdxHE5SB/KMfsPGZVPZcg/bInR2FYUbXOCsTH5VUUg0udAZBFOqg3Mw6btrCe7Ob9GnIE5A9qcEFh6OQobgeoNxxB3Lk2u5d4alfu9AUhZAjPmxkcqM0hglYLhnvV3p1gh483CRnOJCkESBuVYiB2S2rjQn/Am1Xs1d6HGWgFcuhrTzgLXgrDFD1Wzatpfkvo6UbDeYgj38hYsowv+JWu7n2JaetKxRogY3GQIxn0bXGghU3KWxBo64ioVIqM3TCR8ukeR1wJA9Dc0S+t8KeSw98mfSjKxm2pSRwx1MbhPqSuv0o2N5pmEgYIzh9bfzHzHOqtnW86Zl+eoqy+GpyZSfqD+0SDJxhI8KeaH7M/I1w==""
+         5FLzwnf61bYbMZnSGEGE0iZzzM0QrbWzO2huNaPhrYBrW4YikdUh8BcV8wm2APWMmlXbcFA272KdxHE5SB/KMfsPGZVPZcg/bInR2FYUbXOCsTH5VUUg0udAZBFOqg3Mw6btrCe7Ob9GnIE5A9qcEFh6OQobgeoNxxB3Lk2u5d4alfu9AUhZAjPmxkcqM0hglYLhnvV3p1gh483CRnOJCkESBuVYiB2S2rjQn/Am1Xs1d6HGWgFcuhrTzgLXgrDFD1Wzatpfkvo6UbDeYgj38hYsowv+JWu7n2JaetKxRoiMVGnxQ47jRj2AzSlk1Slf4UFzdIMr0+ve3Aahvc2bDk4WD5L0aXkmI83Ek0gayCtfiACPtpxrOnIff36Z50jseeLhez4Zacl1V6KdaXIfOXN55Xcb1ym+HdGdCa/SD/jgmLXTIwCqcw==
+        Token=""eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOiIyMDIyMTU1MDQzMTUiLCJsbWd1aWQiOiJDUzAwMDAwMDIwMTYxNDExMzYwNzkyMjc3Mzc3MzkyNjQiLCJsbWlkIjoiMyIsImNpZCI6IjIwMTYxNCIsInVuaXRpZCI6IjEwNTc5MCIsImlzcyI6Imthb3NoaSIsInRlc3RsYXN0ZHRpbWUiOiIyMDI0LzEwLzE2IDEzOjQ1OjQ0IiwidGVzdHN0YXJ0ZHRpbWUiOiIyMDI0LzEwLzE2IDExOjU1OjMwIiwiVG9rZW5EYXRlIjoiMjAyNC0xMC0xNiAxMzo0NTo0NCIsImV4cCI6MTcyOTA2OTU0NH0.IoHSoVj2K3An_NRsPJZXK6TeGZMynVw-sLtK32SADQk""
+                eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOiIyMDIyMTU1MDQzMTUiLCJsbWd1aWQiOiJDUzAwMDAwMDIwMTYxNDExMzYwNzkyMjc3Mzc3MzkyNjQiLCJsbWlkIjoiMyIsImNpZCI6IjIwMTYxNCIsInVuaXRpZCI6IjEwNTc5MCIsImlzcyI6Imthb3NoaSIsInRlc3RsYXN0ZHRpbWUiOiIyMDI0LzEwLzE2IDIyOjIxOjIxIiwidGVzdHN0YXJ0ZHRpbWUiOiIyMDI0LzEwLzE2IDIyOjIxOjIxIiwiVG9rZW5EYXRlIjoiMjAyNC0xMC0xNiAyMjoyMToyMSIsImV4cCI6MTcyOTEwMDQ4MX0.2bzsl58SJphVVFhNKL1gxlpXRq4LF9ktp2IWErM9Zjg""
+
+
+        TITypeInfoList=""""
+        TiFieldInfoList=""""
+        vision=""1.1.118.2""
+        isgaijuan=""1""
+        stuid=""202215504315""
+        UsedTime=""0:03:01""
+        Score=""0""
+        Score100=""0""><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""1"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2253105"" lin_id=""TM000000201614100011164841093334962176"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""2"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2252104"" lin_id=""TM000000201614100011164840891077234688"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""3"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2241107"" lin_id=""TM000000201614100011164839836490797056"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""4"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2241103"" lin_id=""TM000000201614100011164838009405837312"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""5"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2231115"" lin_id=""TM000000201614100011164837074407395328"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""0"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" /></kaoshi>
+
+
+        <?xml version=""1.0"" encoding=""UTF-8""?><kaoshi
+Linkey=""5FLzwnf61bYbMZnSGEGE0iZzzM0QrbWzO2huNaPhrYBrW4YikdUh8BcV8wm2APWMmlXbcFA272KdxHE5SB/KMfsPGZVPZcg/bInR2FYUbXOCsTH5VUUg0udAZBFOqg3Mw6btrCe7Ob9GnIE5A9qcEFh6OQobgeoNxxB3Lk2u5d4alfu9AUhZAjPmxkcqM0hglYLhnvV3p1gh483CRnOJCkESBuVYiB2S2rjQn/Am1Xs1d6HGWgFcuhrTzgLXgrDFD1Wzatpfkvo6UbDeYgj38hYsowv+JWu7n2JaetKxRoiMVGnxQ47jRj2AzSlk1Slf4UFzdIMr0+ve3Aahvc2bDk4WD5L0aXkmI83Ek0gayCtfiACPtpxrOnIff36Z50jseeLhez4Zacl1V6KdaXIfOXN55Xcb1ym+HdGdCa/SD/jgmLXTIwCqcw=="" 
+        Token=""eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOiIyMDIyMTU1MDQzMTUiLCJsbWd1aWQiOiJDUzAwMDAwMDIwMTYxNDExMzYwNzkyMjc3Mzc3MzkyNjQiLCJsbWlkIjoiMyIsImNpZCI6IjIwMTYxNCIsInVuaXRpZCI6IjEwNTc5MCIsImlzcyI6Imthb3NoaSIsInRlc3RsYXN0ZHRpbWUiOiIyMDI0LzEwLzE2IDIyOjIxOjIxIiwidGVzdHN0YXJ0ZHRpbWUiOiIyMDI0LzEwLzE2IDIyOjIxOjIxIiwiVG9rZW5EYXRlIjoiMjAyNC0xMC0xNiAyMjoyMToyMSIsImV4cCI6MTcyOTEwMDQ4MX0.2bzsl58SJphVVFhNKL1gxlpXRq4LF9ktp2IWErM9Zjg"" 
+        TITypeInfoList="""" TiFieldInfoList="""" vision=""1.1.118.2"" isgaijuan=""1"" stuid=""202215504315"" UsedTime=""00:02:07"" Score=""0"" Score100=""0""><score
+mid=""1"" m_title=""�����ļ����ļ���"" msid=""0"" ms_title="""" st_idx=""1"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2253105"" lin_id=""TM000000201614100011164841093334962176"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /><score
+mid=""1"" m_title=""�����ļ����ļ���"" msid=""0"" ms_title="""" st_idx=""2"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2252104"" lin_id=""TM000000201614100011164840891077234688"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /><score
+mid=""1"" m_title=""�����ļ����ļ���"" msid=""0"" ms_title="""" st_idx=""3"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2241107"" lin_id=""TM000000201614100011164839836490797056"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /><score
+mid=""1"" m_title=""�����ļ����ļ���"" msid=""0"" ms_title="""" st_idx=""4"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2241103"" lin_id=""TM000000201614100011164838009405837312"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /><score
+mid=""1"" m_title=""�����ļ����ļ���"" msid=""0"" ms_title="""" st_idx=""5"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2231115"" lin_id=""TM000000201614100011164837074407395328"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /></kaoshi>
+
+
+        text4  qid=""2253105""
+        text5  lin_id=""TM000000201614100011164841093334962176""
+        value  type_id=""7""
+        s_string2 = ""
+        text6 = "0";
+
+        OuterXml    "<score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""1"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2253105"" lin_id=""TM000000201614100011164841093334962176"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4.00"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" />"    String
+
+
+        "<?xml version=""1.0"" encoding=""UTF-8""?><kaoshi
+Linkey=""5FLzwnf61bYbMZnSGEGE0iZzzM0QrbWzO2huNaPhrYBrW4YikdUh8BcV8wm2APWMmlXbcFA272KdxHE5SB/KMfsPGZVPZcg/bInR2FYUbXOCsTH5VUUg0udAZBFOqg3Mw6btrCe7Ob9GnIE5A9qcEFh6OQobgeoNxxB3Lk2u5d4alfu9AUhZAjPmxkcqM0hglYLhnvV3p1gh483CRnOJCkESBuVYiB2S2rjQn/Am1Xs1d6HGWgFcuhrTzgLXgrDFD1Wzatpfkvo6UbDeYgj38hYsowv+JWu7n2JaetKxRogY3GQIxn0bXGghU3KWxBo64ioVIqM3TCR8ukeR1wJA9Dc0S+t8KeSw98mfSjKxm2pSRwx1MbhPqSuv0o2N5pmEgYIzh9bfzHzHOqtnW86Zl+eoqy+GpyZSfqD+0SDJxhI8KeaH7M/I1w==""
+        Token=""eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOiIyMDIyMTU1MDQzMTUiLCJsbWd1aWQiOiJDUzAwMDAwMDIwMTYxNDExMzYwNzkyMjc3Mzc3MzkyNjQiLCJsbWlkIjoiMyIsImNpZCI6IjIwMTYxNCIsInVuaXRpZCI6IjEwNTc5MCIsImlzcyI6Imthb3NoaSIsInRlc3RsYXN0ZHRpbWUiOiIyMDI0LzEwLzE2IDEzOjQ1OjQ0IiwidGVzdHN0YXJ0ZHRpbWUiOiIyMDI0LzEwLzE2IDExOjU1OjMwIiwiVG9rZW5EYXRlIjoiMjAyNC0xMC0xNiAxMzo0NTo0NCIsImV4cCI6MTcyOTA2OTU0NH0.IoHSoVj2K3An_NRsPJZXK6TeGZMynVw-sLtK32SADQk""
+        TITypeInfoList="""" TiFieldInfoList="""" vision=""1.1.118.2"" isgaijuan=""1"" stuid=""202215504315"" UsedTime=""0:03:01"" Score=""0"" Score100=""0""><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""1"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2253105"" lin_id=""TM000000201614100011164841093334962176"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4.00"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""2"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2252104"" lin_id=""TM000000201614100011164840891077234688"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4.00"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""3"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2241107"" lin_id=""TM000000201614100011164839836490797056"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4.00"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""4"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2241103"" lin_id=""TM000000201614100011164838009405837312"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4.00"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /><score
+mid=""1"" m_title=""管理文件和文件夹"" msid=""0"" ms_title="""" st_idx=""5"" stype=""10001"" sttype=""000000-150"" type_id=""7"" b_lin=""true"" b_gj=""false"" qid=""2231115"" lin_id=""TM000000201614100011164837074407395328"" studan_file="""" defa_file="""" st_fs=""4"" stud_fs=""4.00"" key01="""" key02="""" key03="""" key04="""" key05="""" key06="""" TITypeInfoList="""" TiFieldInfoList="""" isStuDone=""1"" /></kaoshi>"
+
+
+        <?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope/"
+                                                             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                             xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<soap:Body>
+    <TransFile xmlns="http://tempuri.org/">
+        <data>
+            VUVzREJDMEFDUWdJQVBHUVVGbUFzRXdRLy8vLy8vLy8vLzhEQUJRQWJHbHVBUUFRQUFJTEFBQUFBQUFBVEFNQUFBQUFBQUQzVURBZmVsRXRucUVneFByKzZHSTNwcWFmVkhxcDlaNWg2WVhZem80Wi9jclNwUWpWYnhMY0xHMyt5Sk9pM0tzYXNQUGZFQ3luNkMwb0VaNFRIS2JiVzBYdEdBbHcxR29OeTZaTmJhTDl5dTU1WFllNDAwaEhKdnpaelprREwxdlhzUDVhVHE1ckxNN2RJZDczRVNvazFDQkxaMVZMMUloQmVCMS93N2JLNmNuZmF4R2w5RFllRmoyWWRVR29iVkM2SGg0Tkl0WFFBRm9nMDlSVVJhQjFZS056c2hJbzJmZDErRVRkenhMcWRYMFFNZnlGMUU1aGpSZzN2M2R3VlJKMU4reW5YWUNQMEtTMy9FMndEMjlOQThINlphc0R6c0NYQTBuRWdJZEtXR1ltUDhWUWpqMi8rcUdNdk5PZ08yL0V1WkxLSCs3eWNGdUxKTFYvRHVWMDFyMDF0SVFtZklPSFcrQmZSWjRhU05WaS9Ed3VucHNzYzBneXF3dktLMWw1aDRldmNuT3duTGwvd1ZvMEVZVGRnc0dES0h4RmgxaGFmMHJWZmVJb2Q4RWRkcTVaQW1BdlE2bU1CSy92emswL3MraDA0MlFuVkQzb3ROZmt0TXRsUkt4SjZ2YXRBTWx3UjU0NWhNVFd0WW56akFZNGs2SStCQXNGOVRoYnQyaG5za0k4UHh3aU9ONFB2OWpLejVPWXlTd3g4RXgraytOSTZoeUtqTm5IczdIWU90VmVEeVFsQkd2ams0c3ZZR2UvRllLQkp6dUJjWklmVmJOWGNZTXM5Y01FbFhaSWJPUmc0dzZzY2FGamRJdUtTemFkTjVyTENUdDFKNTRXY0ZIeU1yRm9UcXRtUFc0SFA3U3J1SHdYRkNPaHNpbmFmR2swdnVqdk4vbUdoZ2V0dGhGVkc1MWdzdnZ3S1BNSFhnaWNKTXg2ZFZZVkFPRzRMT0pOcWcrbGUrbVlSbEhaNkR0ajNCMWhpczR2MlFHNHlMMHMvS1pjN1NNSkhFY1ZFOEcrWmRsWHlrbXlDbHQ3MWdLaGZFQVFaNjN3R2F3U3hEYVhJK1pCYUhtbW03cXAwY3ZBTVcvUHNXWFFuaDhYNWxzT1pRYVFPdmpvL0JzSUhIc083a0dwbmwvQUhDSmhyak5Ba2RuRUJNREM1eUF3TE83OVJHeVJocnY3TWl5cm0xQ005VU1nYmh5N21sLzgrVzZRZ1Z1QXQyMUxHZWMrMm9adEJ2VHRIN0FWZ1BqdjJNRVV1Y1M1RzA3ZlBkMVhtZGVZRTZrTkZMQnVsRHNDT0tmb0R2eis3c1Uzczc5ZmZXK3N5S294THVvb29VZ0tVdFpEd052YnIrYkRsdGJuSUVOVGVUQ1VPaTNGaU5nb2ZYQTNWR2t2ZUpsRmM2eEJBd2FjdzZrSk5ha0pEN05WMjQyYWtRSEVlaitYR29lcVpvbzdsZlNVY3RuMjhZS2VpUzdIREhSSVcwdmhXOFloOWZ6QlJIdUFVRXNIQ0lDd1RCQk1Bd0FBQUFBQUFBSUxBQUFBQUFBQVVFc0JBak1BTFFBSkNBZ0E4WkJRV1lDd1RCRC8vLy8vLy8vLy93TUFGQUFBQUFBQUFBQUFBQUFBQUFBQUFHeHBiZ0VBRUFBQ0N3QUFBQUFBQUV3REFBQUFBQUFBVUVzRkJnQUFBQUFCQUFFQVJRQUFBSmtEQUFBQUFBPT0=
+        </data>
+        <pa>
+            OGixmpSZ55ykSQ721XdfQ8AhjjgG%2b0nm1afP%2fcLkv3ItEkL%2bSQkuWgcF2zyciwDVt5Zwfuxe%2bwLFyDoOTxqNNWXtJok%2f%2bzEz9Qe00FETkvwzIYvYtxgBgZe7HIEk6GVOncK94ysdip%2b1i%2fa1sckPGPInuMVLzxiSSModr%2bGSTdYrdkXkgLioWEQx7wFz5lB6EZLDP%2fZ2t6AkdVwHeQjxh101lhd0xF6cDfFr8tfq4AsMsDv5%2b00aa9Rm6rtDYRfu2T5UmtoJFmD6TDez%2fQCf1YigwZH6ovRTFfhcujJyj4bjM2tZYPM8eShBSl1LU%2flbsFgp2nkpF4K0xqjF0S5JM0xuRbGQOXCYgEV8AW5PqfP65ekqD25EIayRefEG91vVrJOPFUkfF7G8lJ1RNH%2fL5H5aTH%2bM9ACHUR8%2bRKM6VBX46a7rykvDgiHEJI6m%2bBQY8fK5YR4C6roAhozd5UnCOHiXBwQ4OJxhU5JN8xTPn0VvqhqlXnPxtTggRRMG76B0Q2ycTJCwp%2bgcngUdkAufgTf2C1mpExlhTtoK8SN%2fqQAPqjPDnAtwe9iH367RFyxugDy71GijBC9ZZy4vUg7CBk%2bFysMgJHcKbwTPRcPpO4K9IIyPegaRpccG%2fFjpzDbGmlyDS4y%2fRQLsGGVIs%2fm039FJQ6cXvuP5QGybCp6FqI8tueVr%2fIw20P41oAuVqs8qfIAjyUmeg1uWBoCCegy5UfGD%2fFAxOK6rVKh9%2fjoRzuLMxX%2bFloHrs2xc0LTcOaUXubLDeoSXuiB95Z8Kadord4viHE6yfGJGEHQ9VwV4C8pUKxlULfG9WiIgbvEOjtJw60FSGZzZdU0a9JjZClZlRl96b%2bkDKFifWetHP9aeaBn7SBhU2uASiaBgjz%2fjYN%2bcxM0wbo1DzHnwYSQm4aT1Yg%3d%3d
+        </pa>
+    </TransFile>
+</soap:Body>
+</soap:Envelope>
+
+
+        public static string CreateEncryptedZipToData(string entryName, string stringData, string password)
+        {
+        string result;
+        using (MemoryStream memoryStream = new MemoryStream())
+        {
+        byte[] inArray;
+        using (ZipOutputStream zipOutputStream = new ZipOutputStream(memoryStream))
+        {
+        zipOutputStream.Password = password;
+        ZipEntry entry = new ZipEntry(entryName);
+        zipOutputStream.PutNextEntry(entry);
+        using (StreamWriter streamWriter = new StreamWriter(zipOutputStream))
+        {
+        streamWriter.Write(stringData);
+        }
+        zipOutputStream.Finish();
+        zipOutputStream.Close();
+        inArray = memoryStream.ToArray();
+        }
+        memoryStream.Close();
+        string text = Convert.ToBase64String(inArray);
+        result = text;
+        }
+        return result;
+        }
